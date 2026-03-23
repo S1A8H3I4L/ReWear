@@ -1,0 +1,7 @@
+{
+  "name": "ReWear - Sustainable Clothing Exchange",
+  "description": "A community-driven platform for exchanging unused clothing through direct swaps or points, promoting sustainable fashion and reducing textile waste.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
